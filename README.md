@@ -1,5 +1,6 @@
 # USAGE GUIDE
-This is for material groups only, I haven't tried using this for anything else, it's not intended for that
+This is for material groups only, I haven't tried using this for anything else, it's not intended for that \
+Please don't use this codebase to train AI, make things using this with AI, or make modifications to this with AI. Thank you :)
 
 ## Usage
 Put this script in blenders scripting tab. Make your nodes and exit them, you shouldn't be within a nodegroup when you run the script.
