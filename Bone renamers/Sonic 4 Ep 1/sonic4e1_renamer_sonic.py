@@ -13,7 +13,7 @@ bone_names = \
      'RightUpLeg', 'RightLeg', 'RightFoot', 'RightToe', 'RightLegCuff', 'RightKnee',
      'Tail', 'Tail1', 'Spine', 'Spine1', 'Neck', 'Head',
      'LeftHighHair', 'LeftHighHair1', 'RightHighHair', 'RightHighHair1',
-     'LeftLowHair', 'LeftLowHair1', 'LowRightHair', 'RightLowHair1',
+     'LeftLowHair', 'LeftLowHair1', 'RightLowHair', 'RightLowHair1',
      'TopHair', 'TopHair1', 'LowHair', 'LowHair1',
      'Mouth',
      'RightMouthCorner', 'MouthDown', 'LeftMouthCorner', 'MouthUp', 'CenterEyebrow',
@@ -36,7 +36,7 @@ bone_names = \
      'RightHandPinky1', 'RightHandPinky2', 'RightHandPinky3',
      'RightArmCuff', 'RightElbow',
      'LeftBodyQuill', 'RightBodyQuill',
-     'MeshMouth', 'MeshBody', 'MeshEyelids', 'MeshEyes', 'MeshExtremities']
+     'MeshBody', 'MeshExtremities', 'MeshMouth', 'MeshEyes', 'MeshEyelids']
 
 
 def rename_bones():
