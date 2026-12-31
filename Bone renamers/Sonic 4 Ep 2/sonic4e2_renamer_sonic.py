@@ -2,7 +2,7 @@ import bpy
 from bpy.types import Armature, Object
 
 '''
-This is a Blender script for Sonic 4 Ep 1 Sonic. 
+This is a Blender script for Sonic 4 Ep 2 Sonic. 
 Open this in Blenders Scripting window and select your Characters rig in object mode, and then run the script.
 '''
 
